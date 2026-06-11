@@ -1,0 +1,5 @@
+SELECT * FROM Books LIMIT 5;
+
+SELECT * FROM Customers LIMIT 5;
+
+SELECT * FROM Orders LIMIT 5;
